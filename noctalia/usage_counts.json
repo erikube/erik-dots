@@ -1,0 +1,9 @@
+{
+  "Applications": {
+    "/usr/share/applications/discord.desktop": 1,
+    "/usr/share/applications/firefox.desktop": 6,
+    "/usr/share/applications/kitty.desktop": 1,
+    "/usr/share/applications/org.prismlauncher.PrismLauncher.desktop": 4,
+    "/var/lib/flatpak/exports/share/applications/org.mypaint.MyPaint.desktop": 2
+  }
+}

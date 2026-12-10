@@ -1,0 +1,157 @@
+config_version = 20
+
+[accessibility]
+font_scale = 1.0500000081956387
+ui_scale = 1.1000000089406967
+
+[bar.default]
+center = [ "clock", "group:g3" ]
+end = [ "media", "tray", "group:g2", "group:g1", "control-center", "session" ]
+margin_ends = 0
+radius = 15
+radius_top_left = 0
+radius_top_right = 0
+start = [ "launcher", "group:g4", "workspaces" ]
+thickness = 32
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g1"
+    members = [ "network", "bluetooth", "clipboard", "notifications" ]
+    opacity = 1.0
+    padding = 6.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g2"
+    members = [ "volume", "brightness" ]
+    opacity = 1.0
+    padding = 6.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g3"
+    members = [ "battery", "spacer_2", "ram", "spacer_3", "cpu" ]
+    opacity = 1.0
+    padding = 6.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g4"
+    members = [ "wallpaper", "wallhaven" ]
+    opacity = 1.0
+    padding = 6.0
+
+[location]
+auto_locate = true
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 959.9999389648438
+    cy = 852.5
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugins]
+enabled = [ "noctalia/wallhaven" ]
+
+[shell]
+font_family = "JetBrainsMono Nerd Font"
+polkit_agent = true
+
+    [shell.greeter_sync]
+    auto_sync = true
+
+    [shell.launcher]
+    default_view = "all"
+
+[theme]
+source = "wallpaper"
+wallpaper_scheme = "vibrant"
+
+    [theme.templates]
+    builtin_ids = [ "cava", "gtk3", "gtk4", "kitty", "mango", "niri", "qt" ]
+
+[wallpaper]
+directory = "/home/erik/Pictures/Wallpapers"
+
+    [wallpaper.default]
+    path = "/home/erik/Pictures/Wallpapers/wallhaven-q2wv5r.jpg"
+
+    [wallpaper.last]
+    path = "/home/erik/Pictures/Wallpapers/wallhaven-q2wv5r.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/erik/Pictures/Wallpapers/wallhaven-q2wv5r.jpg"
+
+[weather]
+unit = "imperial"
+
+[widget.clock]
+format = "{:%l:%M %p}"
+
+[widget.cpu]
+visualization = "none"
+
+[widget.network]
+show_label = false
+
+[widget.ram]
+visualization = "none"
+
+[widget.spacer_2]
+type = "spacer"
+
+[widget.spacer_3]
+type = "spacer"
+
+[widget.wallhaven]
+type = "noctalia/wallhaven:wallhaven"
